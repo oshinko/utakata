@@ -1,0 +1,7 @@
+# Go build and test outputs
+*.exe
+*.exe~
+*.test
+coverage.out
+/utakata
+/data/
